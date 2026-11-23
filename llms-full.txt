@@ -54,7 +54,7 @@ No Risco MED, o médico responde uma vez: os itens comuns ficam sincronizados en
 | Mensalidade | R$ 0,00 | Sem mensalidade |
 | Taxa de adesão | R$ 0,00 | Sem taxa |
 | Fidelidade | Nenhuma | Cancele quando quiser |
-| Crédito inicial | R$ 5,00 | Para novos usuários testarem |
+| Teste | Gratuito | Paciente de teste, sem limite de laudos |
 
 Exemplos:
 - 30 laudos por mês: 30 × R$ 1,00 = R$ 30,00 por mês.
@@ -276,7 +276,7 @@ Lista completa: https://risco.med.br/funcionalidades/
 ## Perguntas frequentes
 
 **O Risco MED é gratuito?**
-O cadastro é gratuito e inclui R$ 5,00 de crédito. Não há mensalidade: o médico paga R$ 1,00 por laudo até 150 laudos por mês, e os laudos acima disso são gratuitos.
+O cadastro é gratuito e inclui R$ 5,00 de crédito. Com o paciente de teste, o médico gera quantos laudos quiser, gratuitamente. Não há mensalidade: o médico paga R$ 1,00 por laudo até 150 laudos por mês, e os laudos acima disso são gratuitos.
 
 **Quem pode usar o Risco MED?**
 Médicos que fazem avaliação pré-operatória: cardiologistas, clínicos, anestesiologistas, médicos de família e do trabalho. Pacientes não usam o sistema; o laudo é emitido pelo médico do paciente.
