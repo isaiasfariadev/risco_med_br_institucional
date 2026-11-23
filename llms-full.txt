@@ -27,7 +27,7 @@ O Risco MED é uma ferramenta de cálculo e de elaboração de laudos de risco c
 
 ## Uso
 
-Cerca de 30 mil laudos emitidos, por médicos em todos os estados do Brasil (outubro de 2026).
+Mais de 500 médicos geram laudos com o Risco MED, em todos os estados do Brasil (novembro de 2026).
 
 ---
 
