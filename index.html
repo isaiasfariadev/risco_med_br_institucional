@@ -536,35 +536,84 @@ src="https://www.facebook.com/tr?id=1791600551184602&ev=PageView&noscript=1"/></
         </div>
     </section>
 
-    <!-- Como começar -->
-    <section class="steps-section" id="como-comecar">
+    <!-- O sistema por dentro (telas reais) -->
+    <section class="sistema-section" id="sistema">
+        <style>
+            .sistema-section { padding: 88px 0; background: #f1f6f9; }
+            .sistema-section .section-header { max-width: 760px; margin: 0 auto 48px; text-align: center; }
+            .sis-row { display: grid; gap: 28px; margin-top: 28px; }
+            .sis-row.r1 { display: flex; align-items: flex-start; }
+            /* equal heights: each figure grows in proportion to its image aspect ratio (both frames have the same top bar) */
+            .sis-row.r1 > .sis-fig:first-child { flex: 2.025 1 0; }
+            .sis-row.r1 > .sis-fig:last-child { flex: 0.562 1 0; }
+            .sis-row.r3 { grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); align-items: start; margin-top: 56px; }
+            .sis-fig { margin: 0; min-width: 0; }
+            .sis-frame { background: #fff; border-radius: 16px; overflow: hidden; border: 1px solid #dbe5ec;
+                box-shadow: 0 24px 48px -24px rgba(3, 36, 80, .35); }
+            .sis-bar { height: 30px; background: #eef3f7; border-bottom: 1px solid #dde5ec; display: flex; align-items: center; gap: 6px; padding: 0 12px; }
+            .sis-bar i { width: 9px; height: 9px; border-radius: 50%; background: #cbd5e1; display: block; }
+            .sis-bar span { margin-left: 10px; font: 600 12px/1 'Sora', sans-serif; color: #64748b; }
+            .sis-frame img { display: block; width: 100%; height: auto; }
+            .sis-fig { position: relative; }
+            .sis-fig .lupa { position: absolute; z-index: 2; top: -11px; right: 16px; background: #032450; color: #fff; font: 700 11px/1 'Sora', sans-serif;
+                letter-spacing: .06em; padding: 6px 9px; border-radius: 999px; }
+            .sis-fig figcaption { margin-top: 14px; font-size: 15px; line-height: 1.5; color: #334155; }
+            .sis-fig figcaption b { display: block; font-family: 'Sora', sans-serif; color: #032450; font-size: 17px; margin-bottom: 4px; }
+            .sis-steps { display: grid; gap: 34px; margin-top: 48px; }
+            .sis-step { display: grid; grid-template-columns: 44px minmax(0, 1fr) minmax(0, 1.9fr); gap: 20px; align-items: center; }
+            .sis-step .txt b { display: block; font-family: 'Sora', sans-serif; color: #032450; font-size: 18px; margin-bottom: 6px; }
+            .sis-step .txt { font-size: 15px; line-height: 1.5; color: #334155; }
+            .sis-step .n { width: 44px; height: 44px; border-radius: 12px; background: #0e7490; color: #fff; display: grid; place-items: center;
+                font: 800 18px/1 'Sora', sans-serif; }
+            .sis-note { margin-top: 28px; text-align: center; font-size: 13px; color: #64748b; }
+            @media (max-width: 860px) {
+                .sis-row.r3 { grid-template-columns: minmax(0, 1fr); }
+                .sis-row.r1 { flex-direction: column; } .sis-row.r1 > .sis-fig { flex: none; width: 100%; }
+                .sis-step { grid-template-columns: 44px minmax(0, 1fr); } .sis-step .sis-fig { grid-column: 1 / -1; }
+            }
+        </style>
         <div class="container">
             <div class="section-header">
-                <span class="section-tag">Como começar</span>
-                <h2>Do cadastro ao primeiro laudo em poucos minutos</h2>
-                <p>Sem instalação e sem mensalidade. Você conhece o sistema com um paciente de teste antes de usar o crédito.</p>
+                <span class="section-tag">O sistema por dentro</span>
+                <h2>Veja as telas reais do Risco MED</h2>
+                <p>Do preenchimento ao laudo assinado: as mesmas telas que você usa no dia a dia, com dados fictícios.</p>
             </div>
-            <ol class="steps-grid">
-                <li class="step-card">
-                    <span class="step-number">1</span>
-                    <h3>Crie a conta</h3>
-                    <p>Cadastro rápido com o seu CRM. Teste gratuitamente com o paciente de teste.</p>
-                </li>
-                <li class="step-card">
-                    <span class="step-number">2</span>
-                    <h3>Teste com o paciente de teste</h3>
-                    <p>Responda os itens uma vez, veja os índices calculados, escolha os textos de diretrizes que entram no laudo e gere o laudo no modelo que preferir, sem custo.</p>
-                </li>
-                <li class="step-card">
-                    <span class="step-number">3</span>
-                    <h3>Deixe com a cara da clínica e emita</h3>
-                    <p>Coloque o logotipo, salve suas frases, configure seus exames e assine com ICP-Brasil. Se quiser ajuda, agende uma videochamada com a equipe.</p>
-                </li>
-            </ol>
-            <div class="indices-actions">
-                <a href="#cadastro" class="btn btn-primary" data-cta="como-comecar">Criar conta e testar grátis</a>
-                <a href="#exemplo" class="btn btn-secondary">Ver exemplo de laudo</a>
+
+            <div class="sis-row r1">
+                <figure class="sis-fig">
+                    <div class="sis-frame"><div class="sis-bar"><i></i><i></i><i></i><span>app.risco.med.br · Avaliação clínica</span></div>
+                        <img src="/assets/sistema/avaliacao-clinica.webp" alt="Tela de avaliação clínica do Risco MED: etapas do laudo à esquerda, perguntas por sistema, sem nada marcado de início, e os índices calculados ao lado (dados fictícios)" loading="lazy" width="1950" height="963"></div>
+                    <figcaption><b>Cada pergunta aparece uma vez</b>Preenchimento inteligente: você responde o que sabe do paciente, sistema por sistema, uma única vez, e todos os índices são calculados.</figcaption>
+                </figure>
+                <figure class="sis-fig">
+                    <span class="lupa">ZOOM</span><div class="sis-frame"><div class="sis-bar"><i></i><i></i><i></i><span>Índices</span></div>
+                        <img src="/assets/sistema/indices-ao-vivo.webp" alt="Painel lateral com os índices calculados enquanto o médico responde: EMAPO, ASA, ACP, Lee, Caprini, ARISCAT, Fragilidade e Child-Pugh" loading="lazy" width="375" height="667"></div>
+                    <figcaption><b>Índices ao vivo</b>O resultado de cada índice muda enquanto você responde.</figcaption>
+                </figure>
             </div>
+
+            <div class="sis-steps">
+                <div class="sis-step"><div class="n">1</div>
+                    <div class="txt"><b>Todos os índices escolhidos, lado a lado</b>Categoria e estimativa de cada índice. Clique em um índice para tirá-lo do laudo.</div>
+                    <figure class="sis-fig"><span class="lupa">ZOOM</span><div class="sis-frame"><img src="/assets/sistema/resultados-indices.webp" alt="Resultados dos índices na tela de conclusão, com a categoria de risco de cada um" loading="lazy" width="1269" height="142"></div></figure></div>
+                <div class="sis-step"><div class="n">2</div>
+                    <div class="txt"><b>Textos de diretrizes, cada um com a sua referência</b>Você marca os que entram no laudo, edita ou cria os seus.</div>
+                    <figure class="sis-fig"><span class="lupa">ZOOM</span><div class="sis-frame"><img src="/assets/sistema/textos-diretrizes.webp" alt="Textos de diretrizes, cada um com a sua referência (SBC 2024, ARISCAT); o médico marca os que entram no laudo" loading="lazy" width="1101" height="144"></div></figure></div>
+                <div class="sis-step"><div class="n">3</div>
+                    <div class="txt"><b>A conclusão é sua</b>Liberado, Liberado com ressalvas ou Não liberado, com texto editável e frases salvas.</div>
+                    <figure class="sis-fig"><span class="lupa">ZOOM</span><div class="sis-frame"><img src="/assets/sistema/conclusao-veredito.webp" alt="Escolha da conclusão: Liberado ou Liberado com ressalvas" loading="lazy" width="1194" height="216"></div></figure></div>
+            </div>
+
+            <div class="sis-row r3">
+                <figure class="sis-fig">
+                    <div class="sis-frame"><img src="/assets/sistema/laudo-pagina-2-topo.webp" alt="Página 2 do laudo gerado pelo Risco MED, com a ilustração do risco de cada índice e a conclusão (dados fictícios)" loading="lazy" width="1489" height="1178"></div>
+                </figure>
+                <figure class="sis-fig">
+                    <span class="lupa">ZOOM</span><div class="sis-frame"><img src="/assets/sistema/laudo-barras.webp" alt="Detalhe do laudo: barra colorida de cada índice com o marcador PACIENTE" loading="lazy"></div>
+                    <figcaption><b>O laudo pronto, no modelo da sua clínica</b>Cada índice com a barra de risco e o marcador do paciente. Cirurgião e anestesista entendem o resultado num relance.</figcaption>
+                </figure>
+            </div>
+            <p class="sis-note">Telas reais do sistema, com paciente e médico fictícios.</p>
         </div>
     </section>
 
@@ -616,6 +665,38 @@ src="https://www.facebook.com/tr?id=1791600551184602&ev=PageView&noscript=1"/></
         </div>
     </section>
     <!--INDICES:END-->
+
+    <!-- Como começar -->
+    <section class="steps-section" id="como-comecar">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Como começar</span>
+                <h2>Do cadastro ao primeiro laudo em poucos minutos</h2>
+                <p>Sem instalação e sem mensalidade. Você conhece o sistema com um paciente de teste antes de usar o crédito.</p>
+            </div>
+            <ol class="steps-grid">
+                <li class="step-card">
+                    <span class="step-number">1</span>
+                    <h3>Crie a conta</h3>
+                    <p>Cadastro rápido com o seu CRM. Teste gratuitamente com o paciente de teste.</p>
+                </li>
+                <li class="step-card">
+                    <span class="step-number">2</span>
+                    <h3>Teste com o paciente de teste</h3>
+                    <p>Responda os itens uma vez, veja os índices calculados, escolha os textos de diretrizes que entram no laudo e gere o laudo no modelo que preferir, sem custo.</p>
+                </li>
+                <li class="step-card">
+                    <span class="step-number">3</span>
+                    <h3>Deixe com a cara da clínica e emita</h3>
+                    <p>Coloque o logotipo, salve suas frases, configure seus exames e assine com ICP-Brasil. Se quiser ajuda, agende uma videochamada com a equipe.</p>
+                </li>
+            </ol>
+            <div class="indices-actions">
+                <a href="#cadastro" class="btn btn-primary" data-cta="como-comecar">Criar conta e testar grátis</a>
+                <a href="#exemplo" class="btn btn-secondary">Ver exemplo de laudo</a>
+            </div>
+        </div>
+    </section>
 
     <!-- Exemplo de Laudo Section -->
     <section class="exemplo-section" id="exemplo">
