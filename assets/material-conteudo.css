@@ -1,0 +1,132 @@
+/* =====================================================================
+   TESTE: componentes no estilo Material Design 3 nas páginas de conteúdo
+   (índices, modelo, CID, assinatura, integrações, funcionalidades, 404),
+   com as cores e as fontes da marca. Só CSS: nenhuma mudança de conteúdo.
+   Par da página inicial: /assets/material.css.
+   Para voltar, remova a linha <link ... material-conteudo.css> das páginas
+   (e este arquivo).
+   ===================================================================== */
+
+:root {
+    --md-primary: #0e7490;
+    --md-primary-container: #e0f2f7;
+    --md-on-primary-container: #032450;
+    --md-secondary-container: #e3f6f5;
+    --md-on-secondary-container: #0b5f76;
+    --md-surface-low: #f7f9fb;
+    --md-surface-container: #eef3f6;
+    --md-outline: #9ca3af;
+    --md-outline-variant: #e2e8ee;
+    --md-elev-1: 0 1px 2px rgba(3, 36, 80, .12), 0 1px 3px 1px rgba(3, 36, 80, .08);
+    --md-elev-2: 0 1px 2px rgba(3, 36, 80, .14), 0 2px 6px 2px rgba(3, 36, 80, .08);
+    --md-elev-3: 0 1px 3px rgba(3, 36, 80, .14), 0 4px 8px 3px rgba(3, 36, 80, .08);
+    --md-ease: cubic-bezier(.2, 0, 0, 1);
+    --shadow-sm: var(--md-elev-1);
+    --shadow-md: var(--md-elev-2);
+}
+
+:focus-visible { outline: 2px solid var(--md-primary); outline-offset: 2px; }
+
+/* ---------- Barra superior ---------- */
+.header { border-bottom: 0; box-shadow: 0 1px 0 var(--md-outline-variant); background: rgba(255, 255, 255, .94); }
+.nav-links { gap: .35rem; }
+.nav-links a { border-radius: 100px; padding: .45rem .9rem; font-weight: 600; }
+.nav-links a:hover { color: var(--md-on-secondary-container); background: var(--md-secondary-container); }
+.badge { border-radius: 8px; }
+
+/* ---------- Hero ---------- */
+.alert-badge { border-radius: 8px; box-shadow: var(--md-elev-1); border-color: var(--md-outline-variant); }
+
+/* ---------- Botões: pill, cor chapada, state layer ---------- */
+.btn {
+    justify-content: center;
+    min-height: 44px;
+    padding: .7rem 1.6rem;
+    border-radius: 100px;
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: .01em;
+    line-height: 1.25;
+    transition: background-color 200ms var(--md-ease), box-shadow 200ms var(--md-ease), color 200ms var(--md-ease), border-color 200ms var(--md-ease);
+}
+.btn-primary { background: var(--md-primary); color: #fff; box-shadow: none; }
+.btn-primary:hover { transform: none; background: color-mix(in srgb, var(--md-primary) 90%, #fff); box-shadow: var(--md-elev-1); }
+.btn-secondary { background: transparent; color: var(--md-primary); border: 1px solid var(--md-outline); }
+.btn-secondary:hover { background: rgba(14, 116, 144, .08); border-color: var(--md-outline); color: var(--md-primary); }
+
+/* ---------- Rótulos e chips ---------- */
+.section-tag { border-radius: 8px; text-transform: none; letter-spacing: .01em; font-weight: 600; }
+.card-badge { border-radius: 8px; text-transform: none; letter-spacing: .01em; }
+.pill-new { border-radius: 8px; }
+.hub-count { border-radius: 8px; }
+
+/* ---------- Cards ---------- */
+.problem-card { background: var(--md-surface-low); border: 0; border-radius: 16px; }
+.comparison-card { border-radius: 24px; box-shadow: var(--md-elev-1); }
+.comparison-card.bad { border-width: 2px; }
+.comparison-card.good { border-width: 2px; }
+.price-box { border-radius: 16px; box-shadow: var(--md-elev-2); }
+.step-card { background: #fff; border: 1px solid var(--md-outline-variant); border-radius: 16px; }
+.step-number { border-radius: 12px; background: var(--md-primary-container); color: var(--md-primary); }
+.hub-card { border-color: var(--md-outline-variant); border-radius: 16px; transition: box-shadow 200ms var(--md-ease), background-color 200ms var(--md-ease); }
+.hub-card:hover, .hub-card:focus-visible { border-color: var(--md-outline-variant); box-shadow: var(--md-elev-2); }
+
+/* ---------- Artigo: tabelas no estilo data table ---------- */
+.table-wrap { border: 1px solid var(--md-outline-variant); border-radius: 16px; }
+.table-wrap table { margin: 0; }
+.article th, .article td { border: 0; border-bottom: 1px solid var(--md-outline-variant); padding: .75rem .9rem; }
+.article tr:last-child td { border-bottom: 0; }
+.article th { background: var(--md-surface-container); font-weight: 600; }
+.article tbody tr:hover td { background: var(--md-surface-low); }
+
+/* Destaques e chamadas */
+.article .note {
+    background: var(--md-primary-container);
+    color: var(--md-on-primary-container);
+    border-left: 0;
+    border-radius: 16px;
+    padding: 1rem 1.25rem;
+}
+.article .cta-box { background: var(--md-surface-low); border: 0; border-radius: 28px; }
+.article .cta-inline { background: var(--md-surface-low); border: 0; border-radius: 16px; }
+.cta-after-table { border-radius: 24px; }
+.cta-after-table .btn { border-radius: 100px; }
+.cta-after-table .btn:hover { background: var(--md-primary-container); color: var(--md-on-primary-container); }
+
+/* Imagens */
+.article img { border: 0; border-radius: 16px; box-shadow: var(--md-elev-1); }
+.laudo-preview img { border: 0; border-radius: 16px; box-shadow: var(--md-elev-2); }
+.docs-embed { border-color: var(--md-outline-variant); border-radius: 16px; }
+
+/* Botão "ver tabela completa" */
+.def-toggle { border: 1px solid var(--md-outline); border-radius: 100px; padding: .6rem 1.25rem; font-weight: 600; }
+.def-toggle:hover, .def-toggle:focus-visible { background: rgba(14, 116, 144, .08); color: var(--md-primary); }
+
+/* ---------- Calculadoras ---------- */
+.mica-calc { background: var(--md-surface-low); border: 0; border-radius: 24px; padding: 1.5rem; }
+.mica-grid input, .mica-grid select {
+    min-height: 48px;
+    border: 1px solid var(--md-outline);
+    border-radius: 8px;
+    padding: .7rem .85rem;
+}
+.mica-grid input:focus-visible, .mica-grid select:focus-visible { outline: 0; border-color: var(--md-primary); box-shadow: inset 0 0 0 1px var(--md-primary); }
+.mica-result { background: var(--md-primary-container); border: 0; border-radius: 16px; }
+.mica-result .mica-label { text-transform: none; letter-spacing: .01em; font-weight: 600; color: var(--md-on-secondary-container); }
+.mica-result strong { color: var(--md-on-primary-container); }
+
+/* Calculadoras de Lee, ACP, EMAPO, Caprini e Pádua (estilo inline na página: mais especificidade) */
+html body .rc-list label {
+    border-color: var(--md-outline-variant);
+    border-radius: 12px;
+    transition: background-color 150ms var(--md-ease), border-color 150ms var(--md-ease);
+}
+html body .rc-list label:hover { background: var(--md-surface-container); }
+html body .rc-list label:has(input:checked) { border-color: var(--md-primary); background: var(--md-primary-container); }
+html body .rc-select select { min-height: 48px; border: 1px solid var(--md-outline); border-radius: 8px; }
+html body .rc-calc .mica-result { box-shadow: var(--md-elev-3); }
+html body .rc-cta { border-radius: 16px; }
+html body .rc-cta .btn { border-radius: 100px; }
+
+/* Links no texto do artigo na cor primária da marca */
+.article p a:not(.btn), .article li a:not(.btn), .article td a:not(.btn) { color: var(--md-primary); text-underline-offset: 2px; }

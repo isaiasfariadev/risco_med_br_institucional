@@ -1,0 +1,252 @@
+/* =====================================================================
+   TESTE: componentes no estilo Material Design 3, com as cores e as
+   fontes da marca (navy #032450, primária #0e7490, teal #0db4ac,
+   verde #16a34a; Sora + DM Sans). Só CSS: nenhuma mudança de conteúdo.
+   Para voltar ao visual anterior, remova a linha <link ... material.css>
+   do index.html (e este arquivo).
+   ===================================================================== */
+
+:root {
+    /* Papéis de cor no padrão M3, preenchidos com as cores da marca */
+    --md-primary: #0e7490;
+    --md-on-primary: #ffffff;
+    --md-primary-container: #e0f2f7;
+    --md-on-primary-container: #032450;
+    --md-secondary-container: #e3f6f5;
+    --md-on-secondary-container: #0b5f76;
+    --md-tertiary: #16a34a;
+    --md-tertiary-container: #dcfce7;
+    --md-on-tertiary-container: #14532d;
+    --md-surface: #ffffff;
+    --md-surface-low: #f7f9fb;
+    --md-surface-container: #eef3f6;
+    --md-on-surface: #111827;
+    --md-on-surface-variant: #4b5563;
+    --md-outline: #9ca3af;
+    --md-outline-variant: #e2e8ee;
+
+    /* Elevação M3 (sombras curtas e suaves) */
+    --md-elev-1: 0 1px 2px rgba(3, 36, 80, .12), 0 1px 3px 1px rgba(3, 36, 80, .08);
+    --md-elev-2: 0 1px 2px rgba(3, 36, 80, .14), 0 2px 6px 2px rgba(3, 36, 80, .08);
+    --md-elev-3: 0 1px 3px rgba(3, 36, 80, .14), 0 4px 8px 3px rgba(3, 36, 80, .08);
+    --md-ease: cubic-bezier(.2, 0, 0, 1);
+
+    /* Formas e movimento M3 aplicados aos tokens do site */
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 12px;
+    --radius-xl: 16px;
+    --radius-2xl: 28px;
+    --shadow-sm: var(--md-elev-1);
+    --shadow-md: var(--md-elev-1);
+    --shadow-lg: var(--md-elev-2);
+    --shadow-xl: var(--md-elev-3);
+    --shadow-2xl: var(--md-elev-3);
+    --transition-fast: 150ms var(--md-ease);
+    --transition-base: 200ms var(--md-ease);
+    --transition-slow: 300ms var(--md-ease);
+}
+
+:focus-visible { outline: 2px solid var(--md-primary); outline-offset: 2px; }
+
+/* ---------- Botões: pill, cor chapada, state layer no hover ---------- */
+.btn {
+    min-height: 44px;
+    padding: 11px 24px;
+    border-radius: 100px;
+    font-family: var(--font-body);
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: .01em;
+    line-height: 20px;
+    box-shadow: none;
+    justify-content: center;
+}
+.btn::before {
+    top: 0; left: 0; width: 100%; height: 100%;
+    transform: none;
+    border-radius: inherit;
+    background: currentColor;
+    opacity: 0;
+    transition: opacity 150ms var(--md-ease);
+}
+.btn:hover::before { width: 100%; height: 100%; opacity: .08; }
+.btn:active::before { opacity: .14; }
+.btn:hover, .btn-primary:hover, .btn-white:hover, .btn-login:hover { transform: none; }
+
+/* Filled */
+.btn-primary { background: var(--md-primary); color: var(--md-on-primary); box-shadow: none; }
+.btn-primary:hover { box-shadow: var(--md-elev-1); }
+/* Outlined */
+.btn-secondary {
+    background: transparent;
+    color: var(--md-primary);
+    border: 1px solid var(--md-outline);
+}
+.btn-secondary:hover { background: transparent; border-color: var(--md-outline); }
+/* Sobre fundo escuro */
+.btn-white { background: #fff; color: var(--md-primary); box-shadow: none; }
+.btn-white:hover { box-shadow: var(--md-elev-1); }
+.btn-outline, .btn-outline-white { border: 1px solid rgba(255, 255, 255, .7); }
+.btn-outline:hover, .btn-outline-white:hover { background: rgba(255, 255, 255, .12); color: #fff; }
+
+.btn-large { min-height: 56px; padding: 16px 32px; font-size: 16px; }
+
+.btn-login {
+    padding: 10px 22px;
+    border-radius: 100px;
+    background: var(--md-primary);
+    font-family: var(--font-body);
+    font-weight: 600;
+}
+.btn-login:hover { background: var(--md-primary); box-shadow: var(--md-elev-1); }
+
+/* ---------- Barra superior ---------- */
+.header { border-bottom: 0; box-shadow: 0 1px 0 var(--md-outline-variant); }
+.nav-menu { gap: 6px; }
+.nav-menu a { font-family: var(--font-body); font-weight: 600; }
+.nav-menu a:not(.btn-login) { padding: 8px 14px; border-radius: 100px; }
+.nav-menu a:not(.btn-login):hover { color: var(--md-on-secondary-container); background: var(--md-secondary-container); }
+.mobile-toggle { background: transparent; border-radius: 100px; }
+
+/* ---------- Hero ---------- */
+.badge {
+    background: var(--md-surface);
+    border: 1px solid var(--md-outline-variant);
+    border-radius: 8px;
+    color: var(--md-on-primary-container);
+    font-weight: 600;
+    box-shadow: var(--md-elev-1);
+}
+.badge svg { animation: none; }
+.mockup-image { border: 0; border-radius: 28px; box-shadow: var(--md-elev-3); }
+.mockup-badge { border-radius: 16px; box-shadow: var(--md-elev-2); }
+
+/* Faixa de integrações (estilo inline no HTML: precisa de mais especificidade) */
+html body .hib-badge {
+    background: #fff;
+    border: 1px solid var(--md-outline-variant);
+    border-radius: 12px;
+    transition: box-shadow 200ms var(--md-ease);
+}
+html body a.hib-badge:hover { box-shadow: var(--md-elev-1); }
+
+/* ---------- Rótulo de seção: chip ---------- */
+.section-tag {
+    background: var(--md-primary-container);
+    color: var(--md-on-secondary-container);
+    border: 0;
+    border-radius: 8px;
+    text-transform: none;
+    letter-spacing: .01em;
+    font-weight: 600;
+    padding: 6px 14px;
+}
+
+/* ---------- Números (filled cards) ---------- */
+.stat-card {
+    background: var(--md-surface-low);
+    border: 0;
+    border-radius: 16px;
+}
+.stat-card:hover { transform: none; box-shadow: none; background: var(--md-surface-container); border-color: transparent; }
+
+/* ---------- Funcionalidades (outlined cards) ---------- */
+.feature-card {
+    background: var(--md-surface);
+    border: 1px solid var(--md-outline-variant);
+    border-radius: 16px;
+}
+.feature-card:hover { transform: none; box-shadow: var(--md-elev-2); border-color: var(--md-outline-variant); }
+.feature-icon {
+    background: var(--md-primary-container);
+    border: 0;
+    border-radius: 16px;
+}
+.feature-icon svg, .feature-card:hover .feature-icon svg { color: var(--md-primary); }
+.feature-card:hover .feature-icon { background: var(--md-primary-container); transform: none; }
+.pill-new { border-radius: 8px; letter-spacing: .02em; }
+
+/* ---------- Telas do sistema (estilo inline no HTML) ---------- */
+html body .sis-frame { border-color: var(--md-outline-variant); border-radius: 16px; box-shadow: var(--md-elev-3); }
+html body .sis-fig .lupa { border-radius: 8px; }
+html body .sis-step .n { border-radius: 16px; background: var(--md-primary-container); color: var(--md-primary); }
+
+/* ---------- Índices (filled cards + chips) ---------- */
+.indices-group {
+    background: var(--md-surface-low);
+    border: 0;
+    border-radius: 16px;
+}
+.indices-group:hover { background: var(--md-surface-container); box-shadow: none; border-color: transparent; }
+.indices-group-head span { border-radius: 8px; }
+.indices-chips a {
+    background: #fff;
+    border: 1px solid var(--md-outline-variant);
+    border-radius: 8px;
+    color: var(--md-on-secondary-container);
+    font-weight: 600;
+}
+.indices-chips a:hover, .indices-chips a:focus-visible {
+    background: var(--md-primary-container);
+    border-color: var(--md-primary-container);
+    color: var(--md-on-primary-container);
+}
+
+/* ---------- Como começar ---------- */
+.step-card {
+    background: var(--md-surface);
+    border: 1px solid var(--md-outline-variant);
+    border-radius: 16px;
+}
+.step-number {
+    background: var(--md-primary-container);
+    color: var(--md-primary);
+    border-radius: 12px;
+}
+
+/* ---------- Preços ---------- */
+.pricing-card {
+    border: 0;
+    border-radius: 28px;
+    box-shadow: var(--md-elev-2);
+}
+.pricing-badge { border-radius: 8px; }
+.pricing-values { border-radius: 16px; }
+.enterprise-callout { border-radius: 28px; box-shadow: var(--md-elev-2); }
+.enterprise-icon { border-radius: 16px; }
+
+/* ---------- Integração ---------- */
+.integration-diagram { background: var(--md-surface-low); border: 0; border-radius: 28px; }
+.diagram-node { border: 1px solid var(--md-outline-variant); border-radius: 12px; }
+.diagram-node:hover { border-color: var(--md-outline); box-shadow: var(--md-elev-1); }
+.main-node { border: 0; border-radius: 16px; box-shadow: var(--md-elev-2); }
+.benefit-item { background: var(--md-surface-low); border: 0; border-radius: 12px; }
+.benefit-item:hover { background: var(--md-surface-container); border-color: transparent; transform: none; }
+
+/* ---------- FAQ (lista expansível) ---------- */
+.faq-item {
+    background: var(--md-surface);
+    border: 0;
+    border-radius: 16px;
+    box-shadow: var(--md-elev-1);
+}
+.faq-item:hover { box-shadow: var(--md-elev-2); border-color: transparent; }
+.faq-question { font-family: var(--font-body); font-weight: 600; }
+
+/* ---------- Rodapé ---------- */
+.footer-social a { border-radius: 100px; }
+
+/* ---------- CTA fixo no celular: extended FAB ---------- */
+@media (max-width: 768px) {
+    .mobile-cta {
+        background: var(--md-primary);
+        border-radius: 16px;
+        box-shadow: var(--md-elev-3);
+    }
+    .nav-menu a:not(.btn-login) { border-radius: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .btn::before { transition: none; }
+}
