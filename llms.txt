@@ -10,7 +10,7 @@ Preenchimento inteligente: uma doença marcada em um índice já aparece marcada
 - Público: cardiologistas, clínicos, anestesiologistas, médicos de família e do trabalho, clínicas e hospitais no Brasil.
 - Índices: 23, em seis grupos (risco cardíaco, trombótico e sangramento, pulmonar e anestésico, fragilidade e comorbidades, hepático, desfecho cirúrgico), cada um com a tabela de referência e a citação científica.
 - Preço: pré-pago, sem mensalidade, adesão ou fidelidade; R$ 1,00 por laudo até 150 laudos/mês, acima disso sem custo; recarga por PIX; teste gratuito com o paciente de teste, sem limite de laudos. A assinatura digital é opcional e custa R$ 0,50 por laudo assinado.
-- Assinatura e validação: certificado ICP-Brasil no próprio sistema, por enquanto do tipo A1 (MP 2.200-2/2001 e Lei 14.063/2020); qualquer pessoa confere a autenticidade por QR code ou link.
+- Assinatura e validação: certificado ICP-Brasil no próprio sistema, do tipo A1 ou VIDaaS, inclusive o certificado em nuvem gratuito do CFM (MP 2.200-2/2001 e Lei 14.063/2020); qualquer pessoa confere a autenticidade por QR code ou link.
 - Rotina: acesso para secretária com permissões limitadas, rascunho salvo automaticamente, duplicar laudo anterior, histórico por paciente, impressão ao salvar e envio por e-mail.
 - Integração: gratuita com prontuários eletrônicos e outros sistemas, por API REST documentada (https://risco.med.br/integracao/); página de cadastro incorporável (embed).
 - Integrações prontas com prontuários (sem custo): YES Médicos, Feegow (https://risco.med.br/integracao-feegow/), Ninsaúde (https://risco.med.br/integracao-ninsaude/) Clínica nas Nuvens (https://risco.med.br/integracao-clinica-nas-nuvens/) e ProDoctor (https://risco.med.br/integracao-prodoctor/): agenda do dia, importação de dados e medicamentos, e o laudo assinado é anexado ao prontuário do paciente.
@@ -71,7 +71,7 @@ Preenchimento inteligente: uma doença marcada em um índice já aparece marcada
 - [Diretrizes SBC no laudo](https://risco.med.br/diretrizes-sbc-risco-cirurgico/): Para médicos: o que a Diretriz SBC 2024 de avaliação perioperatória e a Diretriz Brasileira de Insuficiência Cardíaca 2026 mudam no laudo pré-operatório (BNP/NT-proBNP, FEVE < 50%, deficiência de ferro, medicamentos a rever e iSGLT2), com a referência de cada texto.
 - [Como fazer o laudo](https://risco.med.br/como-fazer-laudo-risco-cirurgico/): Para médicos: o que o laudo de risco cirúrgico deve conter, como estratificar o risco, redigir recomendações e a conclusão, e o que pedir ao solicitante.
 - [CID para risco cirúrgico](https://risco.med.br/cid-risco-cirurgico/): Qual CID usar no risco cirúrgico e na avaliação pré-operatória? Veja os códigos mais usados e gere o laudo completo com até 23 índices em cerca de 3 minutos.
-- [Assinatura digital e validação](https://risco.med.br/assinatura-digital-laudo-medico/): Laudo de risco cirúrgico assinado com certificado ICP-Brasil, compatível com o validador do ITI e com validação por QR code. Veja como validar.
+- [Assinatura digital e validação](https://risco.med.br/assinatura-digital-laudo-medico/): Assine o laudo de risco cirúrgico com certificado ICP-Brasil A1 ou VIDaaS, inclusive o gratuito do CFM. Compatível com o validador do ITI e QR code.
 
 ## Optional
 
