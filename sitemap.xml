@@ -19,11 +19,6 @@
       <image:caption>Tela de conclusão do Risco MED e laudo gerado com a ilustração do risco de cada índice</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://risco.med.br/assets/modelo-laudo-risco-cirurgico-ilustrado-premium-pagina-2.webp</image:loc>
-      <image:title>Laudo de risco cirúrgico — modelo Ilustrado Premium</image:title>
-      <image:caption>Exemplo de laudo de risco cirúrgico com a ilustração do risco de cada índice (modelo Ilustrado Premium)</image:caption>
-    </image:image>
-    <image:image>
       <image:loc>https://risco.med.br/assets/og-riscomed.jpg</image:loc>
       <image:title>Risco MED — Laudo de Risco Cirúrgico Online</image:title>
       <image:caption>Sistema online para gerar laudos de risco cirúrgico pré-operatório com 23 índices e escores de avaliação perioperatória</image:caption>
@@ -36,6 +31,11 @@
     <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://risco.med.br/assets/modelo-laudo-risco-cirurgico-ilustrado-premium-pagina-2.webp</image:loc>
+      <image:title>Laudo de risco cirúrgico — modelo Ilustrado Premium</image:title>
+      <image:caption>Exemplo de laudo de risco cirúrgico com a ilustração do risco de cada índice (modelo Ilustrado Premium)</image:caption>
+    </image:image>
   </url>
 
   <url>
