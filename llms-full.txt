@@ -215,6 +215,19 @@ Página: https://risco.med.br/cid-risco-cirurgico/
 
 ---
 
+## SBC Risco e Risco MED
+
+Página: https://risco.med.br/sbc-risco/
+- SBC Risco (https://sbcrisco.cardiol.br) é a calculadora gratuita de risco cardiovascular da Sociedade Brasileira de Cardiologia (SBC), sem cadastro, destinada a profissionais de saúde.
+- Base: Diretriz Brasileira de Dislipidemias e Prevenção da Aterosclerose 2025 (Arq Bras Cardiol. 2025;122(9):e20250640) e equações PREVENT da American Heart Association (Circulation 2024).
+- O que mostra: categoria de risco cardiovascular (baixo, intermediário, alto, muito alto, extremo); risco PREVENT em 10 anos (30 a 79 anos) e em 30 anos (30 a 59 anos) de doença cardiovascular aterosclerótica, doença cardiovascular total e insuficiência cardíaca; metas de LDL-c, não-HDL e ApoB; recomendações terapêuticas com seção e página da diretriz; simulador de redução do LDL-c; relatório em PDF.
+- Metas de LDL-c por categoria: baixo < 115 mg/dL; intermediário < 100; alto < 70; muito alto < 50; extremo < 40.
+- Os dados são processados no navegador e não são salvos; o PDF é anônimo, sem dados do paciente, sem assinatura e não personalizável; não há integração com prontuário.
+- Diferença: o SBC Risco responde ao risco cardiovascular de longo prazo e à meta de LDL-c (prevenção). O Risco MED gera o laudo de risco cirúrgico pré-operatório, com até 23 índices (cardíacos, pulmonares, hepáticos, trombóticos, de sangramento e de fragilidade), laudo identificado do paciente, assinatura ICP-Brasil e integração com prontuários eletrônicos. As ferramentas são complementares e o Risco MED não calcula PREVENT nem metas de LDL-c.
+- O Risco MED é independente e não tem parceria nem endosso da SBC.
+
+---
+
 ## Assinatura digital e validação no ITI
 
 Página: https://risco.med.br/assinatura-digital-laudo-medico/
@@ -328,6 +341,7 @@ Certificados ICP-Brasil do tipo A1 (arquivo instalado no computador) e qualquer 
 - https://risco.med.br/como-fazer-laudo-risco-cirurgico/ — como fazer o laudo de risco cirúrgico, passo a passo.
 - https://risco.med.br/vsg-cri-cirurgia-vascular/ — VSG-CRI.
 - https://risco.med.br/assinatura-digital-laudo-medico/ — assinatura digital ICP-Brasil e validação no ITI.
+- https://risco.med.br/sbc-risco/ — SBC Risco (calculadora de risco cardiovascular e metas de LDL-c da SBC): como usar e diferença para o Risco MED, que é complementar (laudo de risco cirúrgico).
 
 ---
 
